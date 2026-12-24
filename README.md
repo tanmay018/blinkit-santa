@@ -16,28 +16,30 @@ Blinkit Santa is a Christmas concept for a 10-minute delivery app. After you pla
 | **4. A friend gets a surprise** | **5. A gift, but no name** | **6. The reveal** |
 | ![Riya's phone: a lock screen notification from her Secret Santa](docs/4-notification.jpg) | ![Riya's phone: gingerbread men and a clue, free with an order of ₹199 or more](docs/5-gift.jpg) | ![Riya's phone: the name tag shows that Aditi was the Santa](docs/6-reveal.jpg) |
 
-## The problem
+## Blinkit's Secret Santa today
 
-Blinkit's existing Secret Santa is made for groups. To take part, someone has to:
+Blinkit's existing Secret Santa is made for groups.
 
-1. Find the Christmas banner
-2. Create a group
-3. Invite their friends
-4. Set a date, time and place
-5. Order the gift
+| 1. Start | 2. Set up a group | 3. Invite everyone | 4. Wait for people to join |
+| --- | --- | --- | --- |
+| ![Blinkit's Secret Santa start screen, with a Create group button](docs/today-1-start.jpg) | ![A form asking for a group name, your name, and an exchange date and time](docs/today-2-details.jpg) | ![Group created, with a button to share the invite](docs/today-3-invite.jpg) | ![The group page, which says at least 3 members are needed to play](docs/today-4-members.jpg) |
 
-That's a lot of planning for a 10-minute delivery app.
+Once enough people have joined, everyone is given someone to buy for, and Blinkit delivers the gift.
 
-## The idea
+It works well for an office or a group of friends. But if you just want to surprise one person, you can't: **it needs at least three people**, and someone has to organise them.
 
-Make it about **one friend**, and start it **right after checkout**, when people are waiting for their order anyway.
+## How my approach is different
 
-| Existing flow | This concept |
-| --- | --- |
-| Find a banner | Appears after checkout |
-| Set up a group | Pick one friend |
-| Agree a date, time and place | Nothing to plan |
-| Order the gift | Send a free treat, or pay for a bigger gift |
+I made it about **one friend**, and it starts **right after checkout**, when people are waiting for their order anyway.
+
+| | Blinkit today | My approach |
+| --- | --- | --- |
+| **Where it starts** | You find the Christmas banner | It appears after you place an order |
+| **Who it needs** | A group of at least three | You and one friend |
+| **What you set up** | A group name, an exchange date and invites | Nothing. Pick a treat and a friend |
+| **What you send** | A gift you buy | A free treat, or a bigger gift you pay for |
+| **How it arrives** | Blinkit delivers it to them | It joins their next order |
+| **What happens next** | The group swaps gifts | Your friend finds out it was you, then can be someone's Santa too |
 
 ## How it works
 
@@ -156,4 +158,4 @@ This is a prototype. Orders, messages and contacts are all pretend, and nothing 
 
 - **Photos:** listed with their licences in [credits.html](credits.html).
 - **Music in the video:** "Jingle Bells" by Kevin MacLeod ([incompetech.com](https://incompetech.com)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Shortened and slowed slightly.
-- **Blinkit's name and logo** belong to their owner.
+- **Blinkit's name, logo and app screenshots** belong to their owner.
