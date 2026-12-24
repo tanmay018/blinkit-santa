@@ -1,0 +1,43 @@
+/* Design tokens extracted from two screenshots of Blinkit's Christmas home page, December 2026.
+   Colours are averages of 5x5 px samples. Sizes are measured at 720 px and scaled to a 393 px screen. */
+:root {
+  /* colours */
+  --red-800: #8c0212; /* oklch(0.404 0.163 25.5) */
+  --red-850: #880110; /* oklch(0.395 0.160 25.7) */
+  --red-900: #760107; /* oklch(0.356 0.145 27.3) */
+  --red-950: #54050a; /* oklch(0.286 0.109 25.2) */
+  --red-990: #3c0105; /* oklch(0.226 0.089 24.2) */
+  --pine-600: #164233; /* oklch(0.344 0.056 167.5) */
+  --pine-800: #012d27; /* oklch(0.267 0.047 181.2) */
+  --pine-900: #0e1e18; /* oklch(0.218 0.025 168.1) */
+  --cream-100: #f9eac9; /* oklch(0.941 0.046 86.5) */
+  --leaf-600: #318616; /* oklch(0.547 0.164 139.8) */
+  --grey-100: #ebebeb; /* oklch(0.940 0.000 89.9) */
+  --grey-50: #f5f5f4; /* oklch(0.970 0.001 106.4) */
+  --lime-300: #d3ef7d; /* oklch(0.908 0.144 120.7) */
+
+  /* roles */
+  --header-top: var(--red-800);
+  --header-bottom: var(--red-900);
+  --takeover: var(--red-900);
+  --tile-top: var(--red-950);
+  --tile-bottom: var(--red-990);
+  --banner: var(--pine-800);
+  --santa-bar-left: var(--pine-600);
+  --santa-bar-right: var(--pine-900);
+  --season-band: var(--cream-100);
+  --action: var(--leaf-600);
+  --tab-active: var(--grey-100);
+  --tag-near: var(--lime-300);
+
+  /* component sizes */
+  --search-height: 46px; --search-radius: 11px;
+  --banner-height: 87px;
+  --promo-tile-height: 115px; --promo-tile-radius: 11px; --promo-gap: 12px;
+  --santa-bar-height: 55px;
+  --tabbar-height: 58px;
+
+  /* checkout, sampled from the cart screenshot. It was 232 px wide, so sizes are scaled by 1.69 and rounded */
+  --co-page: #f5f6fb; --co-lilac: #f0edfc; --co-violet: #46339b; --co-savings: #edf3ff; --co-mint: #e8f9ec; --co-sky: #d3eff4;
+  --co-gap: 12px;
+}

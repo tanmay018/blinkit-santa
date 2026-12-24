@@ -1,0 +1,14 @@
+# Only the app, the final video and this README are shared
+/*
+!/.gitignore
+!/README.md
+!/index.html
+!/credits.html
+!/app.js
+!/art.js
+!/scooter.js
+!/styles.css
+!/tokens.css
+!/serve.mjs
+!/img/
+!/blinkit-santa-order-to-reveal-jingle-bells.mp4
