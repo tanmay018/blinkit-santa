@@ -6,7 +6,7 @@ Blinkit Santa is a Christmas concept for a 10-minute delivery app. After you pla
 
 > **Unofficial concept. Not made by or affiliated with Blinkit.** Products, prices, names and addresses are samples, and no payment is taken.
 
-**[Watch the 2-minute video](blinkit-santa-order-to-reveal-jingle-bells.mp4)** · [Run the prototype](#run-it) · [Credits](#credits)
+**[Try it in your browser](https://blinkit-santa.vercel.app)** · **[Watch the 2-minute video](https://blinkit-santa.vercel.app/blinkit-santa-order-to-reveal-jingle-bells.mp4)** · [Run the prototype](#run-it) · [Credits](#credits)
 
 ## What it looks like
 
@@ -96,7 +96,7 @@ The first thing I'd test is the ₹199 amount: whether it puts people off, and w
 
 ## Run it
 
-You need [Node.js](https://nodejs.org). There is nothing to install.
+The quickest way is the [live version](https://blinkit-santa.vercel.app). To run it on your own computer, you need [Node.js](https://nodejs.org). There is nothing to install.
 
 ```
 node serve.mjs
