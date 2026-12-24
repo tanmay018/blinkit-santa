@@ -1,20 +1,98 @@
 # Blinkit Santa
 
-A Christmas concept for a grocery delivery app. After you place an order, you can be someone's Secret Santa: pick a free treat for a friend, and it joins their next order of ₹199 or more. Your name stays secret until they place that order.
+**A Secret Santa you can send while you wait for your order.**
 
-**Unofficial concept. Not made by or affiliated with Blinkit.** Products, prices and addresses are samples, and no payment is taken.
+Blinkit Santa is a Christmas concept for a 10-minute delivery app. After you place an order, you can pick a free treat for one friend. It joins their next order of ₹199 or more, and your name stays secret until they place it. Then it's their turn to be someone's Santa.
 
-## Watch it
+> **Unofficial concept. Not made by or affiliated with Blinkit.** Products, prices, names and addresses are samples, and no payment is taken.
 
-[Explanation video, 2 minutes](blinkit-santa-order-to-reveal-jingle-bells.mp4): from placing the order to finding out who the Secret Santa is.
+**[Watch the 2-minute video](blinkit-santa-order-to-reveal-jingle-bells.mp4)** · [Run the prototype](#run-it) · [Credits](#credits)
+
+## What it looks like
+
+| 1. Pick a treat | 2. Leave a clue | 3. Santa collects it |
+| --- | --- | --- |
+| ![Aditi's phone: three free treats to choose from](docs/1-pick.jpg) | ![Aditi's phone: the present is for Riya, with the clue "You owe me chai"](docs/2-clue.jpg) | ![Aditi's phone: Santa rides away on a reindeer scooter with the present](docs/3-santa.jpg) |
+| **4. A friend gets a surprise** | **5. A gift, but no name** | **6. The reveal** |
+| ![Riya's phone: a lock screen notification from her Secret Santa](docs/4-notification.jpg) | ![Riya's phone: gingerbread men and a clue, free with an order of ₹199 or more](docs/5-gift.jpg) | ![Riya's phone: the name tag shows that Aditi was the Santa](docs/6-reveal.jpg) |
+
+## The problem
+
+Blinkit's existing Secret Santa is made for groups. To take part, someone has to:
+
+1. Find the Christmas banner
+2. Create a group
+3. Invite their friends
+4. Set a date, time and place
+5. Order the gift
+
+That's a lot of planning for a 10-minute delivery app.
+
+## The idea
+
+Make it about **one friend**, and start it **right after checkout**, when people are waiting for their order anyway.
+
+| Existing flow | This concept |
+| --- | --- |
+| Find a banner | Appears after checkout |
+| Set up a group | Pick one friend |
+| Agree a date, time and place | Nothing to plan |
+| Order the gift | Send a free treat, or pay for a bigger gift |
 
 ## How it works
 
-1. You place an order, and Santa offers to take a treat to a friend.
-2. You pick a treat and a friend, and can leave a clue.
-3. Santa wraps the present and takes it away.
-4. Your friend gets a present from a secret sender, and it joins their next order.
-5. When they place that order, Santa brings back the name tag, and they can send one too.
+The demo follows two people: **Aditi**, who sends a present, and **Riya**, who gets it.
+
+**Aditi sends a present**
+
+1. She places an order. Santa arrives with it and drops off a present, which opens by itself.
+2. She picks one of three free treats: gingerbread men, hot chocolate or popcorn. Bigger gifts are paid, from ₹149.
+3. She picks a friend. Friends who aren't on Blinkit yet can be invited.
+4. She can leave a clue, such as "You owe me chai".
+5. The present is wrapped and tagged, and Santa takes it away.
+
+**Riya finds out who sent it**
+
+1. She gets a notification that doesn't say who the present is from.
+2. She opens it and sees the treat and the clue. It's free with her next order of ₹199 or more, until 25 December.
+3. The treat joins her order at checkout.
+4. When she places the order, Santa brings the present back with a name tag inside: it was Aditi.
+5. A thank-you goes to Aditi by itself, and Riya is asked to be someone's Santa next.
+
+That last step is the loop: **every present can lead to another one.**
+
+## Why it's designed this way
+
+| Choice | What it should gain | What it costs |
+| --- | --- | --- |
+| One friend, not a group | Takes a few taps, with nothing to organise | Loses the fun of a whole group swapping gifts |
+| Shown after checkout | Everyone who orders sees it, and it never gets in the way of paying | People who don't order never see it |
+| Free with an order of ₹199 or more | Every free treat comes with an order, which helps cover its cost | It's less of a pure gift |
+| The sender stays secret | Curiosity gives the friend a reason to order | An unnamed gift can look suspicious |
+| Only three free treats | Quick to choose, and easier to stock | Less personal, though paid gifts add choice |
+| Thank-you sent automatically | The sender always hears back | The friend can't write their own |
+
+Some details that follow from this:
+
+- **An unnamed gift shouldn't feel like a scam.** The present comes with a clue, says what's needed to get it, and has a clear way to stop these presents.
+- **Paid gifts don't need a ₹199 order.** The sender has already paid, so the friend can order anything to get it.
+- **Nobody has to sit through the animation.** Santa's pick-up can be skipped, and the app shows less movement to people who have asked their device for that.
+
+## What it could do for the business
+
+These are expectations, not results. The concept hasn't been tested with users.
+
+- **More people use it.** It shows up after checkout, so nobody has to look for it.
+- **New people join.** A free treat is a friend's reason to try the app, and then they're asked to send one too.
+- **More orders.** Free treats need an order of ₹199 or more. Friends can also pay for bigger gifts, and brands could pay to be one of the treats.
+
+**How I'd check it works**
+
+1. How many orders lead to a treat being sent
+2. How many friends place their first order
+3. Extra sales, after paying for the treats
+
+The first thing I'd test is the ₹199 amount: whether it puts people off, and what happens when it's lower.
 
 ## Run it
 
@@ -26,8 +104,25 @@ node serve.mjs
 
 Then open http://127.0.0.1:4173
 
+**To see the whole story:** add something to the cart, place the order, send a treat to Riya, then tap **"Prototype: see Riya's phone"** to switch to her side.
+
+## What's inside
+
+It's built with plain HTML, CSS and JavaScript, with no frameworks.
+
+| File | What it does |
+| --- | --- |
+| `index.html` | The page and the phone |
+| `app.js` | The screens and the Secret Santa flow |
+| `art.js`, `scooter.js` | Drawn artwork, including Santa and his scooter |
+| `styles.css`, `tokens.css` | Layout, colours and animation |
+| `img/` | Product photos and the present |
+| `serve.mjs` | A small server for running it on your computer |
+
+This is a prototype. Orders, messages and contacts are all pretend, and nothing is sent to anyone.
+
 ## Credits
 
-- Photos: listed with their licences in [credits.html](credits.html).
-- Music in the video: "Jingle Bells" by Kevin MacLeod ([incompetech.com](https://incompetech.com)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Shortened and slowed slightly.
-- Blinkit's name and logo belong to their owner.
+- **Photos:** listed with their licences in [credits.html](credits.html).
+- **Music in the video:** "Jingle Bells" by Kevin MacLeod ([incompetech.com](https://incompetech.com)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Shortened and slowed slightly.
+- **Blinkit's name and logo** belong to their owner.
