@@ -96,34 +96,34 @@ The first thing I'd test is the ₹199 amount: whether it puts people off, and w
 
 ## Questions people ask
 
-**If a paid gift is already paid for, why does the friend have to order?**<br>
-It travels with their next order, so there's no separate delivery to pay for. It can be any order, even a carton of milk. Ordering is also what reveals the name, so the surprise lasts until then.
+- **If a paid gift is already paid for, why does the friend have to order?**<br>
+  It travels with their next order, so there's no separate delivery to pay for. It can be any order, even a carton of milk. Ordering is also what reveals the name, so the surprise lasts until then.
 
-I also tried a version where the friend just taps "Deliver it to me". It's kinder to the friend, but Blinkit pays for an extra trip. I'd test both.
+  I also tried a version where the friend just taps "Deliver it to me". It's kinder to the friend, but Blinkit pays for an extra trip. I'd test both.
 
-**Who pays for delivery?**<br>
-Nobody pays extra for the present, because it comes with an order that's going out anyway. A small order still has the usual delivery charge.
+- **Who pays for delivery?**<br>
+  Nobody pays extra for the present, because it comes with an order that's going out anyway. A small order still has the usual delivery charge.
 
-**Who pays for the free treats?**<br>
-Blinkit, or brands who want people to try their product. Each free treat needs an order of ₹199 or more, so it always comes with a sale. I don't have real cost figures, so whether it pays for itself is something to test.
+- **Who pays for the free treats?**<br>
+  Blinkit, or brands who want people to try their product. Each free treat needs an order of ₹199 or more, so it always comes with a sale. I don't have real cost figures, so whether it pays for itself is something to test.
 
-**What if the friend never orders?**<br>
-A free treat isn't sent, so there's no treat to pay for. For a paid gift, the sender gets their money back after 25 December.
+- **What if the friend never orders?**<br>
+  A free treat isn't sent, so there's no treat to pay for. For a paid gift, the sender gets their money back after 25 December.
 
-**Isn't this spam for people who aren't on Blinkit?**<br>
-They get one message, only because a friend chose them, and they can stop it with one tap.
+- **Isn't this spam for people who aren't on Blinkit?**<br>
+  They get one message, only because a friend chose them, and they can stop it with one tap.
 
-**Why does it need my contacts?**<br>
-Only to show which friends are on Blinkit. You can type a number instead. The prototype skips the permission step, but a real app would ask first, and you could say no.
+- **Why does it need my contacts?**<br>
+  Only to show which friends are on Blinkit. You can type a number instead. The prototype skips the permission step, but a real app would ask first, and you could say no.
 
-**Couldn't people abuse the free treats?**<br>
-Each one needs a real order of ₹199 or more, and a friend can only have one Secret Santa present waiting at a time. A real launch would need more limits, such as a cap per person.
+- **Couldn't people abuse the free treats?**<br>
+  Each one needs a real order of ₹199 or more, and a friend can only have one Secret Santa present waiting at a time. A real launch would need more limits, such as a cap per person.
 
-**How do you know people want this?**<br>
-I don't yet. It's a concept. I'd measure [the three things above](#what-it-could-do-for-the-business): treats sent, first orders from friends, and extra sales after paying for the treats.
+- **How do you know people want this?**<br>
+  I don't yet. It's a concept. I'd measure [the three things above](#what-it-could-do-for-the-business): treats sent, first orders from friends, and extra sales after paying for the treats.
 
-**What happens after Christmas?**<br>
-The same idea could work for Diwali, Valentine's Day or birthdays.
+- **What happens after Christmas?**<br>
+  The same idea could work for Diwali, Valentine's Day or birthdays.
 
 ## Run it
 
